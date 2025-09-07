@@ -1,0 +1,291 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #FFFFFF;
+}
+
+.birinchi{
+    margin: 10px;
+    display: flex;
+    gap: 40px;
+}
+
+.first{
+    background-color: #995DB5;
+    border-radius: 8px;
+    border: 1px solid black;
+    width: 250px;
+    height: 250px;
+    margin: 8px;
+    display:flex;
+
+    gap: 1px;
+    justify-content: start;
+}
+
+.first>.one{
+    background-color: #F7941F;
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    margin: 8px 5px;
+    border: 1px solid black;
+}
+
+.second{
+    background-color: #995DB5;
+    border-radius: 8px;
+    border: 1px solid black;
+    width: 250px;
+    height: 250px;
+    margin: 8px;
+    display:flex;
+
+    gap: 1px;
+    flex-direction: column;
+}
+
+.second>.two{
+    background-color: #F7941F;
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    margin: 8px 5px;
+    border: 1px solid black;
+}
+
+.third{
+    background-color: #995DB5;
+    border-radius: 8px;
+    border: 1px solid black;
+    width: 250px;
+    height: 250px;
+    margin: 8px;
+    display:flex;
+
+    gap: 1px;
+    flex-wrap: wrap;
+}
+
+.third>.three{
+    background-color: #F7941F;
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    margin: 8px 5px;
+    border: 1px solid black;
+}
+
+.fourth{
+    background-color: #995DB5;
+    border-radius: 8px;
+    border: 1px solid black;
+    width: 250px;
+    height: 250px;
+    margin: 8px;
+    display:flex;
+
+    gap: 1px;
+    justify-content: space-between;
+}
+
+.fourth>.four{
+    background-color: #F7941F;
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    margin: 8px 5px;
+    border: 1px solid black;
+}
+
+.ikkinchi{
+    margin: 10px;
+    display: flex;
+    gap: 40px;
+}
+
+.fivth{
+    background-color: #995DB5;
+    border-radius: 8px;
+    border: 1px solid black;
+    width: 250px;
+    height: 250px;
+    margin: 8px;
+    display:flex;
+
+    gap: 1px;
+    justify-content: start;
+}
+
+.fivth>.five{
+    background-color: #F7941F;
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    margin: 8px 5px;
+    border: 1px solid black;
+}
+
+.sixth{
+    background-color: #995DB5;
+    border-radius: 8px;
+    border: 1px solid black;
+    width: 250px;
+    height: 250px;
+    margin: 8px;
+    display:flex;
+
+    gap: 1px;
+    justify-content: start;
+}
+
+.sixth>.six{
+    background-color: #F7941F;
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    margin: 8px 5px;
+    border: 1px solid black;
+}
+
+.seventh{
+    background-color: #995DB5;
+    border-radius: 8px;
+    border: 1px solid black;
+    width: 250px;
+    height: 250px;
+    margin: 8px;
+    display:flex;
+
+    gap: 1px;
+    justify-content: center;
+}
+
+.seventh>.seven{
+    background-color: #F7941F;
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    margin: 8px 5px;
+    border: 1px solid black;
+}
+
+.eighth{
+    background-color: #995DB5;
+    border-radius: 8px;
+    border: 1px solid black;
+    width: 250px;
+    height: 250px;
+    margin: 8px;
+    display:flex;
+
+    gap: 1px;
+    justify-content: space-between;
+}
+
+.eighth>.eig{
+    background-color: #F7941F;
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    margin: 8px 5px;
+    border: 1px solid black;
+}
+
+.uchinchi{
+    margin: 10px;
+    display: flex;
+    gap: 40px;
+}
+
+.ninth{
+    background-color: #995DB5;
+    border-radius: 8px;
+    border: 1px solid black;
+    width: 250px;
+    height: 250px;
+    margin: 8px;
+    display:flex;
+
+    gap: 1px;
+    justify-content: start;
+}
+
+.ninth>.nine{
+    background-color: #F7941F;
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    margin: 8px 5px;
+    border: 1px solid black;
+}
+
+.tenth{
+    background-color: #995DB5;
+    border-radius: 8px;
+    border: 1px solid black;
+    width: 250px;
+    height: 250px;
+    margin: 8px;
+    display:flex;
+
+    gap: 1px;
+    align-items: end;
+}
+
+.tenth>.ten{
+    background-color: #F7941F;
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    margin: 8px 5px;
+    border: 1px solid black;
+}
+
+.eleventh{
+    background-color: #995DB5;
+    border-radius: 8px;
+    border: 1px solid black;
+    width: 250px;
+    height: 250px;
+    margin: 8px;
+    display:flex;
+
+    gap: 1px;
+    justify-content: center;
+}
+
+.eleventh>.eleven{
+    background-color: #F7941F;
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    margin: 8px 5px;
+    border: 1px solid black;
+}
+
+.twelth{
+    background-color: #995DB5;
+    border-radius: 8px;
+    border: 1px solid black;
+    width: 250px;
+    height: 250px;
+    margin: 8px;
+    display:flex;
+
+    gap: 1px;
+    justify-content: space-around;
+}
+
+.twelth>.twelf{
+    background-color: #F7941F;
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    margin: 8px 5px;
+    border: 1px solid black;
+}
